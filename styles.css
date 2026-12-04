@@ -440,6 +440,9 @@ table.holdings {
   font-weight: 600;
 }
 
+.project-chart { margin: 2rem 0 2.5rem; }
+.project-chart img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+.project-chart figcaption { font-size: var(--fs-small); color: var(--muted); margin-top: 0.5rem; }
 .doc-links { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 0.5rem; }
 @media (min-width: 48rem) { .doc-links { grid-template-columns: repeat(3, 1fr); } }
 .doc-link {
